@@ -1,0 +1,13 @@
+# Construction
+
+Yes, there are a few parts and a fair amount of wiring and soldering to do. If you aren’t comfortable soldering, find someone who is! The wiring harnesses are probably the most work to make, but they are essential to hook everything up. I will include a photo of the ones I make that should make it easier to duplicate. Looking at the schematic will help understanding what is connected to what. The 3D printed parts can be purchased from me if you can’t find anybody else to make them from the STL files. I print currently using PLA, so please don’t leave them in the sun, they will melt and deform if it gets too hot!
+
+Also remember that the PCB makes building one of these much easier. There are two versions of the PCB, one that has a built-in 5V regulator and another that requires an external 5V power supply. There are several versions of the 3D printer files for these cases. The external power supply version can supply more current for brighter LEDs. The on-board one can supply about 1.5A but this is adequate for most night work. Using the wand as a light source might require some more light, but building the wand is a little bit more complicated. Send me an email at martinnohr76 @ gmail.com if you want to order one. $40 + shipping for the one without the power supply and $45 + shipping for the one with the built-in power supply. Both of these include a programmed TTGO. The PCB’s without the TTGO are $20 and $25.
+
+All of the screws are metric and should be available from a well-stocked hardware store. I got mine from Ace Hardware.
+
+All of the electronic components and the aluminum channel are available from Amazon. They are likely also available from other vendors. I bought the aluminum shiny ones because I didn’t find the black anodized ones until later. Some people worry that the shiny aluminum will show in the final image. In practice I haven’t seen this, but I do plan to start using the black one after I finish using all the shiny ones I have in a box! I got the WS2812B LED strips from BangGood.com in China. Aliexpress.com also carries the WD2812B. Be aware that the shipping time from China can be quite long. Amazon is faster.
+
+I am considering making a parts bag available with all the hardware parts needed. I buy them in quantity so it would be easy enough to put a bag together.
+
+The PCB version includes a level shifter to go from the ESP32 3.3 volt logic to the 5V specified for the WS2812B LED strips. If you build your own you can omit these level shifters. In testing we found that all our LED strips worked directly with 3.3V logic. There might be a rare LED strip that does not work however so we make no guarantees! Using a level shifter guarantees that the voltage levels meet the specifications.
