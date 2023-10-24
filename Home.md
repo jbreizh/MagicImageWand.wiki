@@ -1,7 +1,7 @@
 ##  Welcome to the Magic Image Wand wiki!
 
 + [Home](Home.md)
-+ [Introduction](Introduction.md)
++ [Introduction](Introduction)
    * [Version History](Introduction-Version-History.md)
    * [Processing BMP Images](Introduction-Processing-BMP-Images.md)
    * [Examples](Introduction-Examples.md)
