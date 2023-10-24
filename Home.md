@@ -6,6 +6,9 @@
    * [Processing BMP Images](Introduction-Processing-BMP-Images)
    * [Examples](Introduction-Examples)
 + [Buttons](Buttons)
+   * [Dedicated Buttons](Buttons-Dedicated-Buttons)
+   * [File Control Settings](Buttons-File-Control-Settings)
+   * [Rotating and Clicking Button](Buttons-Rotating-Clicking-Buttons)
 + [Menus](Menus)
    * [Menu Structure](Menus-Menu-Structure)
    * [Simple Menu Details](Menus-Simple-Menu-Details)
@@ -15,3 +18,4 @@
    * [Parts Lists](Construction-Parts-Lists)
    * [Assembling On Board Power Supply](Construction-Assembling-On-Board-Power-Supply)
    * [Assembling External Power Supply](Construction-Assembling-External-Power-Supply)
+
